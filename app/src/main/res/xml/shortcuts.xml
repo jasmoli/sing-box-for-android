@@ -7,7 +7,7 @@
         android:shortcutShortLabel="@string/action_toggle">
         <intent
             android:action="android.intent.action.MAIN"
-            android:targetClass="io.nekohasekai.sfa.ui.ShortcutActivity"
-            android:targetPackage="io.nekohasekai.sfa" />
+            android:targetClass="io.xireiki.sfa.ui.ShortcutActivity"
+            android:targetPackage="io.xireiki.sfa" />
     </shortcut>
 </shortcuts>
